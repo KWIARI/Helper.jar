@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "helper",
+	"version": "${version}",
+	"name": "Helper",
+	"description": "Быстрое использование расходников FunTime по биндам. Меню на U.",
+	"environment": "client",
+	"entrypoints": { "client": ["ru.helper.HelperClient"] },
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
